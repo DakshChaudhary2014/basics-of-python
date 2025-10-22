@@ -1,0 +1,11 @@
+#printing different birth years with variables
+x=2014
+y=2012
+z=1986
+a=2011
+b=1988
+print(x)
+print(y)
+print(z)
+print(a)
+print(b)
